@@ -4,6 +4,7 @@ Musts
 * 1s within the TxRx Window for reaction
 * Meet all Practicum Requirements
 * Battery Power
+* JTAG
 
 Shoulds
 * Low Power
