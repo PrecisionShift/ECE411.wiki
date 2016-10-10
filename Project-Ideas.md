@@ -7,7 +7,7 @@
 
 # Dice Reader
 
-**Need** – Tyson has a friend who is hard of seeing that plays roleplaying games with him. These games require her to roll dice and then enlist the help of the players at the table, often strangers, to help her read the dice faces. Rather than be subjected to this embarrassing assistance she will lower her face close to the dice, read: millimeters, to see the face. This is also not ideal and takes longer than asking for help.   
+**Need** – Tyson has a friend who is hard of seeing that plays roleplaying games with him. These games require her to roll dice and then enlist the help of the players at the table, often strangers, to help her read the dice faces. Rather than be subjected to this embarrassing assistance she will lower her face close to the dice, read: millimeters, to see the number on the dice. This is also not ideal and takes longer than asking for help.   
 **Objective** – Make an imaging device that dice are rolled on that captures what numbers were rolled and then announces those numbers through a speaker and/or displays them on an LCD screen.  
 **Requirements** – This project would require a camera array backed by a microcontroller that could recognize different types of dice and record what was rolled. It may also require an LCD display for showing numbers in a larger format as well as a speaker for outputting the numbers rolled.
 
