@@ -4,3 +4,7 @@ After reviewing the requirements, commitments, and expertise required for each o
 
 
 ![Decision Matrix](https://raw.githubusercontent.com/PrecisionShift/ECE411/master/Project_Matrix.PNG)
+
+
+
+Each project was viewed through the lenses of User Interface, Physical Design, and Drivers which are the three major areas where hurdles exist that could make or break the project for this team.  Each of the projects was then examined for any hurdles that would raise the score from 0 - 10 depending on the complexity of the hurdle.  The scales for both the Rubric and the Totals is seen above. 
