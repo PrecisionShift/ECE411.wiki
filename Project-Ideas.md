@@ -7,15 +7,15 @@
 
 # Dice Reader
 
-**Need** – Tyson has a friend who is hard of seeing that plays roleplaying games with him. These games require her to roll dice and then enlist the help of the players at the table, often strangers, to help her read the dice faces. Rather than be subjected to this embarrassing assistance she will lower her face close to the dice, read: millimeters, to see the face. This is also not ideal and takes longer than asking for help. 
+**Need** – Tyson has a friend who is hard of seeing that plays roleplaying games with him. These games require her to roll dice and then enlist the help of the players at the table, often strangers, to help her read the dice faces. Rather than be subjected to this embarrassing assistance she will lower her face close to the dice, read: millimeters, to see the face. This is also not ideal and takes longer than asking for help.   
 **Objective** – Make an imaging device that dice are rolled on that captures what numbers were rolled and then announces those numbers through a speaker and/or displays them on an LCD screen.  
 **Requirements** – This project would require a camera array backed by a microcontroller that could recognize different types of dice and record what was rolled. It may also require an LCD display for showing numbers in a larger format as well as a speaker for outputting the numbers rolled.
 
 
 #Flashy Fashion
 
-**Need** –   The first electrical engineering based project JP ever made was a DIY prefab kit from Fry's when he was barely a teenager.  This kit was a small single line LCD Screen name tag which only required him to solder all the parts together. With the help of the team, JP would like to create his own version with an updated, larger, screen capable of being incorporated into a variety of fashion accessories.
-**Objective** –   Create a battery powered, programmable, fashion accessory capable of displaying a message or image.
+**Need** –   The first electrical engineering based project JP ever made was a DIY prefab kit from Fry's when he was barely a teenager.  This kit was a small single line LCD Screen name tag which only required him to solder all the parts together. With the help of the team, JP would like to create his own version with an updated, larger, screen capable of being incorporated into a variety of fashion accessories.  
+**Objective** –   Create a battery powered, programmable, fashion accessory capable of displaying a message or image.  
 **Requirements** –   The device must remain relatively small to be incorporated into a variety of fashion accessories.  It will need an LCD or LED screen capable of displaying a message or image chosen by the wearer. A UI will be needed to program the message or image with a user friendly method for transferring the program information from the computer to the device. All image processing and control of the screen will be done through a microprocessor with suitable I/O ports and internal storage.
 
 
