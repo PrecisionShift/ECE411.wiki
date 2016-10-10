@@ -1,4 +1,4 @@
-# Battery operated costume screen
+# Battery operated costume screen "Flashy Fashion"
 
 
 ## 1.1	Overview  
