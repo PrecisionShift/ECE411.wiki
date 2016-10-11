@@ -12,11 +12,16 @@ To create a wearable, battery operated device, with a small yet practical screen
 
 ### 1.3	Deliverables  
 * PCB with Microcontroller  
-** To include: routing for attachable screen, 1x USB or SD slot, status indicator LEDs, and battery slot.  
+    * To include: routing for attachable screen, 1x USB or SD slot, status indicator LEDs, and battery slot.  
 * Windows or GNU based user interface for programming the device.   
 * 3D Printed enclosure  
 
 ### 1.4	Knowledge Requirements  
 * Software Engineering  
+    * CEGUI or other Platform Independant GUI Library
 * Computer Engineering  
+    * Linux Device Drivers
+    * ARM Assembly
 * Electrical Engineering  
+    * Analog circuit design 
+    * Eagle CAD 
