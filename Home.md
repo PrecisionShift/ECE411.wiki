@@ -1,4 +1,4 @@
-#Welcome to Team 42's ECE411 wiki!
+#Welcome to Team 0x7's ECE411 wiki!
 
 As the term goes on more information will appear here. 
 
