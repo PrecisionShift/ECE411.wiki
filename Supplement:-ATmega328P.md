@@ -9,3 +9,5 @@ The high-performance Atmel picoPower 8-bit AVR RISC-based microcontroller combin
 [Amtel's Toolchain](http://www.atmel.com/tools/atmelavrtoolchainforlinux.aspx)
 
 [Atmel ATMega 8-bit instruction set](http://www.atmel.com/Images/Atmel-0856-AVR-Instruction-Set-Manual.pdf)
+
+[Atmel Studio](http://www.atmel.com/tools/atmelstudio.aspx)
