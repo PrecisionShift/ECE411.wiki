@@ -3,3 +3,5 @@ The Bus Pirate can be used to program Atmel AVR microcontrollers. AVRDUDE versio
 
 ### Links
 [AVR Programming](http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming)
+
+[AVRDude 6.3](http://savannah.nongnu.org/forum/forum.php?forum_id=8461)
