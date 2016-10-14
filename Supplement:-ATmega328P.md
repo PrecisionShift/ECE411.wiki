@@ -5,3 +5,5 @@ The high-performance Atmel picoPower 8-bit AVR RISC-based microcontroller combin
 [DataSheet Summary](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Summary.pdf)
 
 [DataSheet Complete](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_datasheet.pdf)
+
+[Amtel's Toolchain](http://www.atmel.com/tools/atmelavrtoolchainforlinux.aspx)
