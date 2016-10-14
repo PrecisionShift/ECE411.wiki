@@ -10,6 +10,8 @@ The high-performance Atmel picoPower 8-bit AVR RISC-based microcontroller combin
 
 [Atmel ATMega 8-bit instruction set](http://www.atmel.com/Images/Atmel-0856-AVR-Instruction-Set-Manual.pdf)
 
+[Arduino SPI Intro](https://www.dropbox.com/sh/3h3h64xpozgpisi/AADoNCGGIsdGHA4-3D2BZb_Ya?dl=0)
+
 [Atmel CAD library](https://www.dropbox.com/sh/3h3h64xpozgpisi/AADoNCGGIsdGHA4-3D2BZb_Ya?dl=0)
 
 [Atmel Studio](http://www.atmel.com/tools/atmelstudio.aspx)
