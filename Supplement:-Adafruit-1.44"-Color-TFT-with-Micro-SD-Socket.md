@@ -13,4 +13,4 @@ The primary factors for deciding on this display were the ease of connecting, bu
 
 [ST7735R DataSheet](https://cdn-shop.adafruit.com/datasheets/ST7735R_V0.2.pdf)
 
-[PDF Overview](https://github.com/adafruit/Adafruit-1.44-TFT-Breakout-PCB)
+[PDF Overview](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-1-44-color-tft-with-micro-sd-socket.pdf)
