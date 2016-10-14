@@ -3,5 +3,5 @@
 
 ### [ATmega328P](https://github.com/PrecisionShift/ECE411/wiki/Supplement:-ATmega328P)
 
-### [Bus Pirate](blank)
+### [Bus Pirate](https://github.com/PrecisionShift/ECE411/wiki/Supplement:-Bus-Pirate)
 
