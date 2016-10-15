@@ -23,7 +23,7 @@ Further information about the pins on the display can be found on pages 7 and 8 
 In master mode, which I assume we’ll put the Atmel in during operation, the SS pin (pin 14) can be configured as a general output ([Reference pg219](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_datasheet.pdf)). I suggest that we connect that to both TFT_CS (tft chip select) and CCS (card chip select), while inverting one of them so that only one can be on at a time. Two additional IO pins will need to be used. One will go to the D/C for determining whether we send to the data or command area of the TFT. The other will be needed to control the light.
 
 
-For the purposes of programming it we will need access to GND, VCC, Reset, MOSI, MISO, and SCK. Reminder, the pins for the ATMega listed on this table do not match our package.
+For the purposes of programming it we will need access to GND, VCC, Reset, MOSI, MISO, and SCK. Reminder, the pins for the ATmega listed on this table do not match our package. Additionally, if we plan to program post assembly, We should add a switch to cut power to, or otherwise isolate, the adafruit daughter board so the we aren't messing with it while programming.
 
 ![Bus Pirate Connections](https://github.com/PrecisionShift/ECE411/blob/Charleyh-patch-1/wikiMaterial/ProgrammingConnection.png)
 
