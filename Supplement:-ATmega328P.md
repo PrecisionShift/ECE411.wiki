@@ -3,6 +3,12 @@ The high-performance Atmel picoPower 8-bit AVR RISC-based microcontroller combin
 
 ![Block Diagram](https://github.com/PrecisionShift/ECE411/blob/Charleyh-patch-1/wikiMaterial/BlockDiagram.png)
 
+---------------
+
+![Pinout](http://i.imgur.com/AImzfCm.png)
+
+
+
 ### Links
 [DataSheet Summary](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Summary.pdf)
 
