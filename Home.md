@@ -8,6 +8,6 @@ Relevant Pages can be selected on the Right  ------>
 Team Members:
 
 * Tyson Gieszler
-* Charles Hill
+* Charley Hill
 * Jessica Blasch
 * JP Grattan
