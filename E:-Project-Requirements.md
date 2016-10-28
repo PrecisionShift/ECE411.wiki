@@ -16,22 +16,22 @@ To come up with a device that would take a team of 4 student engineers under 10 
 
 **Specific Requirements:**  
 
-Must
-Project must meet all Practicum Requirements
-Project must be battery powered
-Project must have GUI
-Project must be capable of displaying a single static image
+Must  
+Project must meet all Practicum Requirements  
+Project must be battery powered  
+Project must have GUI  
+Project must be capable of displaying a single static image  
 
-Should
-Project should be under 3oz in weight
-Project should be roughly the size of a medium belt buckle (roughly 12 square inches)
-Project should be easily and safely incorporated in clothing
-Project should be capable of showing a single dynamic image
-Project should have a GUI for Windows and GNU
+Should  
+Project should be under 3oz in weight  
+Project should be roughly the size of a medium belt buckle (roughly 12 square inches)  
+Project should be easily and safely incorporated in clothing  
+Project should be capable of showing a single dynamic image  
+Project should have a GUI for Windows and GNU  
 
-May
-Project may be water resistant up to 1 hour in typical Oregon rain.
-Project may be easily sewn into clothing
+May  
+Project may be water resistant up to 1 hour in typical Oregon rain.  
+Project may be easily sewn into clothing  
 
 
 Date: 10/27/2016 Version 1.02
