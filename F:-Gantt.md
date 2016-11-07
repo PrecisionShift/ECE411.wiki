@@ -1,3 +1,3 @@
 ##                           Team 7 Gantt Chart
 
-### [Gantt Chart Link To Follow]()
+![Gantt Chart](http://i.imgur.com/gJZlIEY.png)
