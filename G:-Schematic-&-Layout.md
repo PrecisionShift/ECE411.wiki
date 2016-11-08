@@ -1,5 +1,5 @@
 ##                           Team 7 Schematic & Layout
-
+<b>Date:</b> Nov. 8, 2016 <br>
 <b>Version:</b> 2 <br>
 <b>Changes:</b> Added front GND plane and fixed a connection on TFTCS.
 
