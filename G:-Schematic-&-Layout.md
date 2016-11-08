@@ -1,6 +1,6 @@
 ##                           Team 7 Schematic & Layout
 
-Version: 2
+Version: 2 <br>
 Changes: Added front GND plane and fixed a connection on TFTCS.
 
  
