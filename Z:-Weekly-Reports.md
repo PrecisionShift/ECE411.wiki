@@ -1,3 +1,8 @@
+#Week 45#
+Next Week: Final Board Review. Send board to OSH Park. Fix µC init().
+
+This week: Image Save GUI and Final Board Review Delayed. Investigate issue with µC init().
+ 
 #Week 44#
 Next Week: Continue programming image save GUI. final Board review. Send board off for manufacture.
 
@@ -6,10 +11,10 @@ This week: Begin programming image save GUI. Preliminary Schematic Finished. Fir
 #Week 43#
 Next Week: Begin programming image save GUI. Preliminary Schematic Finished.
 
-This week: Prepare programing development environments. Second review of schematic and PCB.
+This week: Prepare programming development environments. Second review of schematic and PCB.
 
 #Week 42#
-Next Week: Prepare programing development environments. Second review of schematic and PCB.
+Next Week: Prepare programming development environments. Second review of schematic and PCB.
 
 This Week: Finalizing Gantt chart, first review of schematic and PCB. Assigning primary responsibilities for PCB and Embedded Systems team.
 
