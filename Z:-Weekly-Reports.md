@@ -1,3 +1,18 @@
+#Week 48#
+Next Week: Present Project
+
+This Week: Manufacture Boards, Unit test boards, Created Final Presentation 
+
+#Week 47# 
+Next Week: Manufacture boards, begin and finish presentation creation
+
+This Week: Boards Delivered and Received, Thanksgiving Week, Unpaid Time Off, µC init() Resolved - Our LCD defaults to sleep() which should be disabled. SD Card Development stopped. 
+
+#Week 46#
+Next Week: Board Delivered, Thanksgiving week, Resolve µC init()
+
+This Week: Final Board Review completed. Board sent to Osh Park. GUI Development stopped. µC init() unresolved. Order finalized parts list
+
 #Week 45#
 Next Week: Final Board Review. Send board to OSH Park. Fix µC init().
 
