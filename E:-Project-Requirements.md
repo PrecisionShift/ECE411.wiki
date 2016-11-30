@@ -28,7 +28,7 @@ Project should be easily and safely incorporated in clothing
 Project should be capable of showing a single dynamic image  
   
 
-May 
+May   
 Project may have a GUI for Windows and GNU 
 Project may utilize an SD card for easy storage and image programming
 Project may be water resistant up to 1 hour in typical Oregon rain.  
