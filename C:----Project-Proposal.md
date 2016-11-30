@@ -18,7 +18,7 @@ To create a wearable, battery operated device, with a small yet practical screen
 
 ### 1.4	Knowledge Requirements  
 * Software Engineering  
-    * CEGUI or other Platform Independant GUI Library
+    * CEGUI or other Platform Independent GUI Library
 * Computer Engineering  
     * Linux Device Drivers
     * ARM Assembly
