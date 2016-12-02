@@ -29,10 +29,10 @@ Project should be capable of showing a single dynamic image
   
 
 May   
-Project may have a GUI for Windows and GNU 
-Project may utilize an SD card for easy storage and image programming
-Project may be water resistant up to 1 hour in typical Oregon rain.  
-Project may be easily sewn into clothing  
+Project may have a GUI for Windows and GNU   
+Project may utilize an SD card for easy storage and image programming  
+Project may be water resistant up to 1 hour in typical Oregon rain.    
+Project may be easily sewn into clothing    
 
 
 Date: 11/30/2016 Version 1.03
